@@ -14,9 +14,11 @@
     - Created basic HTML list to display DB request data
 
 ### Week 3: _**CURRENT**_
-  - Finish development of alpha build 
-  - Test alpha build
+  - Goals:
+    - Finish development of alpha build 
+    - Test alpha build
 
 ### Week 4
-  - Test alpha build 
-  - Compile documentation for finished minimum viable product
+  - Goals:
+    - Test alpha build 
+    - Compile documentation for finished minimum viable product

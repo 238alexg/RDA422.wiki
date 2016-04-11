@@ -14,3 +14,5 @@ On Friday we each talked more concretely about the actual form of the HTML after
 
 ### Meeting 3 - 4/10/16
 Today we wrote several HTML pages, integrated a HTML form with Flask, and were able to use MongoDB to store that data and display it in a list for SafeRide dispatch. Robby and Alex handled the front-end HTML pages and form/Flask integration, and Dustin set up MongoDB. At the end of the meeting we merged the two parts of the project. Migrated the Assembla Wiki to GitHub (here).
+
+### Meeting 4/12/16: CANCELLED

@@ -1,7 +1,8 @@
 ## Meeting Schedule
 
  * Tuesday @ 5:00 PM
- * Friday @ 12:00 PM 
+ * Friday @ 12:00 PM
+ * and sometimes Sunday...
 
 ### Meeting 1 - 4/1/2016
 In this meeting we chose initial team roles and responsibilities and developed an initial project plan. We have all created Assembla accounts and one shared git repository. We all successfully cloned that repo.

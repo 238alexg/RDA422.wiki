@@ -1,9 +1,9 @@
 ## Project Outline:
-1. Front End
+1. **Front End**
   - User Front End
   - One Page with form that offers necessary fields information to be filled out
   - Submit button at the bottom of the page
-2. SafeRide Employee Front End
+2. **SafeRide Employee Front End**
   - List of Pick-Up requests
   - Rectangle with information 
   - Button to assign driver
@@ -11,12 +11,12 @@
   - FUTURE Possibilities
     - Pending tasks where we know which drivers are currently busy
     - Completed tasks list and data for future
-3. Back End
+3. **Back End**
   - Develop server side code to bring information in from user and provide to dispatcher
   - Interact with database
-4. Database
+4. **Database**
   - Store information between multiple potential users
-5. Security
+5. **Security**
   - FUTURE: Secure personal information
 
 ## Choice of Process:

@@ -1,1 +1,0 @@
-This sidebar holds the individual dev logs for each group member.

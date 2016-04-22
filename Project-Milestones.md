@@ -29,3 +29,6 @@
     - Finished alpha build!
     - Final documentation for the project
     - Added admin login dropdown (UN: admin, PW: secret)
+    - Added input validation
+    - Added end of day button
+    - Finished delete individual ride button

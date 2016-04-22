@@ -17,8 +17,16 @@
   - Goals:
     - Finish development of alpha build 
     - Test alpha build
+  - Outcome:
+    - Have the MVP skeleton, working on fixing bugs bugs and details (new form data)
+    - Testing some stretch goals (hosting on a server)
 
 ### Week 4
   - Goals:
     - Test alpha build 
     - Compile documentation for finished minimum viable product
+  - Outcome:
+    - Finished alpha build!
+    - Final documentation for the project
+    - Fiddling with stretch goals until submission time
+      - Hosting on ix, admin login before list page

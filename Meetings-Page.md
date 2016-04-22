@@ -1,6 +1,5 @@
 ## Meeting Schedule
 
- * Tuesday @ 5:00 PM
  * Friday @ 12:00 PM
  * and sometimes Sunday...
 

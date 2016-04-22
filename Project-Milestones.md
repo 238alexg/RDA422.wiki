@@ -28,5 +28,4 @@
   - Outcome:
     - Finished alpha build!
     - Final documentation for the project
-    - Fiddling with stretch goals until submission time
-      - Hosting on ix, admin login before list page
+    - Added admin login dropdown (UN: admin, PW: secret)

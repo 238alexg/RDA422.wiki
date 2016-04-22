@@ -21,4 +21,4 @@ Today we wrote several HTML pages, integrated a HTML form with Flask, and were a
 Redid a lot of formatting for the pages, added a delete button for future delete function work. Dustin tried to set up Heroku, but it was unsuccessful. We decided to rely on Robert's experience with ix to host our code.
 
 ### Meeting 5 - 4/10/16:
-Today we finished and submitted our MVP. The small bugs we worked out were fixing the time form submission, syncing some new data on the form with the DB (phone numbers), attached the delete function to the delete button on the admin page, and formatted admin so the lists wouldn't appear as jumbled.
+Today we finished and submitted our MVP. The small bugs we worked out were fixing the time form submission, syncing some new data on the form with the DB (phone numbers), deleting some other fields (dropoff time), attached the delete function to the delete button via form on the admin page, and spatially formatted admin so the lists wouldn't appear as jumbled.
